@@ -9,7 +9,7 @@
  *   - installs inline hooks on libc sendto/recvfrom/connect,
  *   - calls back to a license server with Hiddify/1.0 as User-Agent.
  *
- * Companion writeup: https://example.com/writeups/android-cheat-distribution-ti-2026-12
+ * Companion writeup: https://ndtn3010-site.pages.dev/writeups/android-cheat-distribution-ti-2026-12
  *
  * Author:  ndtn3010
  * License: MIT
@@ -23,7 +23,7 @@ rule Android_CheatLoader_ResellerA_2026 {
         description = "Android reseller cheat loader: 3-stage .init_array + Hiddify UA"
         date        = "2026-12-26"
         tlp         = "clear"
-        reference   = "https://example.com/writeups/android-cheat-distribution-ti-2026-12"
+        reference   = "https://ndtn3010-site.pages.dev/writeups/android-cheat-distribution-ti-2026-12"
         severity    = "high"
         kind        = "loader"
 

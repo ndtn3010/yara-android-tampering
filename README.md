@@ -13,7 +13,7 @@ components**, not the games or apps they target. Rules are intended for:
 - shared-sample triage (MalwareBazaar, VirusTotal)
 
 Companion writeups (with IOCs, call-graphs, and disclosure timelines) are
-published at <https://example.com/writeups>.
+published at <https://ndtn3010-site.pages.dev/writeups>.
 
 ## Scope
 
@@ -44,7 +44,7 @@ can be tracked back to a specific signature revision.
 Rules are published after the detected family has been reported to the
 affected publisher / anti-cheat vendor, and after the on-device signal
 described in the companion writeup has been confirmed detectable at the
-platform. Contact: `contact@example.com` (PGP on the website).
+platform. Contact: `nn30102008@gmail.com` (PGP on the website).
 
 ## License
 
